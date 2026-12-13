@@ -1,0 +1,21 @@
+product_id,product_name,category,unit
+P001,Garri,Staples,kg
+P002,Sugar,Sweeteners,kg
+P003,Milk,Dairy,litre
+P004,Rice,Grains,kg
+P005,Cooking Oil,Cooking,litre
+P006,Bread,Bakery,loaf
+P007,Tea,Beverages,box
+P008,Flour,Baking,kg
+P009,Eggs,Poultry,tray
+P010,Tomato Paste,Canned Goods,tin
+P011,Beans,Legumes,kg
+P012,Salt,Seasoning,kg
+P013,Onions,Produce,kg
+P014,Sardines,Canned Goods,tin
+P015,Milo,Beverages,tin
+P016,Butter,Dairy,pack
+P017,Spaghetti,Pasta,pack
+P018,Chicken,Frozen Foods,pack
+P019,Soap,Household,bar
+P020,Bottled Water,Beverages,bottle
